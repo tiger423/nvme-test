@@ -1,0 +1,6 @@
+# No external dependencies required
+# This program uses only Python standard library
+# 
+# System requirements:
+# - nvme-cli package: sudo apt install nvme-cli
+# - Python 3.6 or higher
